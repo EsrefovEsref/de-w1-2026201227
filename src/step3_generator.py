@@ -13,7 +13,7 @@ def main(path):
     bad_values = Counter()
 
     for row in read_rows(path):
-        raw = row["amount"].strip().replace(",", ".")
+        raw = row["amount"]
         try:
             value = float(raw)
         except ValueError:
